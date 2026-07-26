@@ -1,0 +1,37 @@
+TITLE: Aircraft Maintenance Record Keeping Requirements
+
+1. PURPOSE
+This document describes acceptable methods for maintaining aircraft maintenance records
+in accordance with recordkeeping practice for continued airworthiness.
+
+2. RECORD ENTRY REQUIREMENTS
+Each maintenance record entry must include:
+- A description of the work performed, in enough detail that a person unfamiliar with the
+  work could understand what was done and how it was done.
+- The date the work was completed.
+- The name and signature (or certificate number) of the person approving the aircraft for
+  return to service.
+- Total time in service for the airframe, each engine, and each propeller, where required.
+
+3. RETENTION PERIOD
+Maintenance records for repairs and alterations must be retained until the work is
+superseded by work of equivalent scope, or for 1 year, whichever occurs first, except
+records of the last inspection and current status of life-limited parts, which must be
+retained for the life of the aircraft or component.
+
+4. FABRICATED PARTS
+When a part is fabricated by maintenance personnel rather than obtained from a
+manufacturer, the maintenance record entry must describe the part, the materials used,
+and reference any approved data used in fabrication. Replaced material that is
+structurally critical should be mutilated or destroyed to prevent reinstallation on
+another aircraft.
+
+5. REFERENCE TO EXTERNAL DOCUMENTS
+Detailed technical procedures may be referenced rather than transcribed in full, provided
+the referenced document (service bulletin, manufacturer's manual, or advisory circular) is
+retained with the aircraft records and is available for inspection.
+
+6. AIRWORTHINESS DIRECTIVE COMPLIANCE
+Compliance with an Airworthiness Directive (AD) must be recorded separately from routine
+maintenance entries, and must include the AD number, the method of compliance, and (if
+recurring) the next due date or interval.

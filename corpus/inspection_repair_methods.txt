@@ -1,0 +1,37 @@
+TITLE: Acceptable Methods, Techniques, and Practices for Aircraft Inspection and Repair
+
+1. PURPOSE
+This document contains methods, techniques, and practices considered acceptable for the
+inspection and repair of nonpressurized areas of civil aircraft, to be used only when no
+manufacturer repair or maintenance instructions exist for the specific condition found.
+
+2. SCOPE
+The guidance here generally applies to minor repairs. Where a repair falls outside minor
+scope, it may still be used as supporting data for a major repair approval, but such use
+must be documented on the appropriate FAA form referencing the chapter, page, and
+paragraph relied upon.
+
+3. GENERAL INSPECTION PRINCIPLES
+- Inspect for corrosion, cracking, and deformation before and after any repair.
+- Use manufacturer torque values where available; where unavailable, use standard torque
+  tables appropriate to fastener size and material.
+- Any repair affecting flight-critical structure must be inspected by a second qualified
+  person before return to service, where practicable.
+
+4. SAFETY WIRING (TURNBUCKLES AND FASTENERS)
+Turnbuckles and other fasteners requiring safety wire must be secured using either the
+double-wrap or single-wrap method, using two separate lengths of wire for the double-wrap
+method. Safety wire must never be reused. AN standard drawings should be consulted for
+wire gauge and routing.
+
+5. RESPONSIBILITY OF THE PERSON PERFORMING WORK
+A person performing maintenance, alteration, or preventive maintenance on an aircraft,
+engine, propeller, or appliance must use the methods, techniques, and practices prescribed
+in the current manufacturer's maintenance manual or Instructions for Continued
+Airworthiness. Where such instructions do not exist, methods acceptable to the
+Administrator (such as those described in this document) may be used instead.
+
+6. MATERIAL SUBSTITUTION
+Substitution of material during a repair is only acceptable when the substitute material
+has equal or greater strength, corrosion resistance, and durability characteristics as the
+original, and the substitution is documented in the maintenance record.

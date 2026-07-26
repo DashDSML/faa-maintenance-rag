@@ -1,0 +1,37 @@
+TITLE: Airworthiness Directives — Owner and Operator Compliance Responsibilities
+
+1. PURPOSE
+This document provides guidance to owners and operators of aircraft concerning their
+responsibility for complying with Airworthiness Directives (ADs) and for recording AD
+compliance in the appropriate maintenance records.
+
+2. WHAT IS AN AIRWORTHINESS DIRECTIVE
+An AD is a legally enforceable regulation issued to correct an unsafe condition in a
+product (aircraft, engine, propeller, or appliance). Compliance with an applicable AD is
+mandatory unless an alternative method of compliance (AMOC) has been approved.
+
+3. OWNER/OPERATOR RESPONSIBILITY
+The owner or operator is responsible for ensuring that all applicable ADs are complied
+with within the compliance time stated in the AD, and for maintaining records showing:
+- The AD number and revision date.
+- The method used to comply (repair, inspection, modification, or replacement).
+- The date of compliance and, for recurring ADs, the next due date, expressed in hours,
+  cycles, or calendar time as specified in the AD.
+
+4. RECURRING VERSUS ONE-TIME ADs
+Some ADs require a one-time action (such as a one-time inspection or modification), while
+others require recurring action at a specified interval. Recurring AD compliance must be
+tracked continuously for the life of the aircraft or affected component, and the tracking
+system must clearly show the next due compliance.
+
+5. ALTERNATIVE METHODS OF COMPLIANCE (AMOC)
+An owner/operator may request approval of an AMOC if they believe an alternative method
+provides an equivalent level of safety. An approved AMOC does not eliminate the
+recordkeeping obligation — compliance under an AMOC must still be documented, referencing
+the AMOC approval.
+
+6. INTERACTION WITH MAINTENANCE RECORDS
+AD compliance entries are related to, but distinct from, routine maintenance record
+entries. An AD compliance record must be clearly identifiable as such within the aircraft
+records, separate from routine inspection or repair entries, so that current AD status
+can be verified without cross-referencing unrelated maintenance work.
